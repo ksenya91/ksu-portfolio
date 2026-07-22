@@ -1,16 +1,15 @@
 {
-  "compilerOptions": {
-    "target": "ES2022",
-    "module": "commonjs",
-    "moduleResolution": "node",
-    "esModuleInterop": true,
-    "resolveJsonModule": true,
-    "sourceMap": true,
-    "strict": true,
-    "skipLibCheck": true,
-    "outDir": "dist",
-    "types": ["node", "jest"]
-  },
-  "include": ["**/*.ts"],
-  "exclude": ["node_modules", "dist", "playwright-report", "test-results"]
+    "compilerOptions": {
+        "target": "ESNext",
+        "module": "commonjs",
+        "moduleResolution": "node",
+        "ignoreDeprecations": "6.0",
+        "sourceMap": true,
+        "outDir": "../tests-out",
+        "experimentalDecorators": true,
+        "esModuleInterop": true,
+        "emitDecoratorMetadata": true,
+        "resolveJsonModule": true,
+        "types": ["node"] // Add only the types you need, e.g. "node"
+    }
 }
